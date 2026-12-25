@@ -1,6 +1,6 @@
 {
-  "code": 18,
-  "name": "1.2",
-  "notes": "Black and white styles: white tiles or black tiles.",
-  "sha256": "695fd9652a86af3934bece88b91deda1cda05eabfe943b5cf8fe8c06954b73aa"
+  "code": 19,
+  "name": "1.2.1",
+  "notes": "Black and white styles, and clearer messages when an update stops.",
+  "sha256": "bcc7e7330c3e20379e288f8390a5aacbe10b99f1ba875b8efd344704529cf1ec"
 }

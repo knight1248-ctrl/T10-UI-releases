@@ -1,6 +1,6 @@
 {
-  "code": 15,
-  "name": "1.0.1",
-  "notes": "A test of updating inside the app. Nothing else changed.",
-  "sha256": "714bf7ebdf468d312fea3bae17e48e48b52d8b4495db65b3009dbd39567b676e"
+  "code": 16,
+  "name": "1.1",
+  "notes": "Tile folders, tilt when you press, and backups.",
+  "sha256": "7ee1d747fdb6cf527ae597fb6b0528f97af898fad075a7a2bb5d34825bf6b40b"
 }

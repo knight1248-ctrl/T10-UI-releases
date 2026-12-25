@@ -1,6 +1,6 @@
 {
-  "code": 17,
-  "name": "1.1.1",
-  "notes": "Add apps to an open folder with the + button.",
-  "sha256": "3e3b023b35e1096a0e13fd802f3323a96b63bf7d89bc7b0b1efea7905b2a8e03"
+  "code": 18,
+  "name": "1.2",
+  "notes": "Black and white styles: white tiles or black tiles.",
+  "sha256": "695fd9652a86af3934bece88b91deda1cda05eabfe943b5cf8fe8c06954b73aa"
 }

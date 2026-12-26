@@ -1,6 +1,6 @@
 {
-  "code": 23,
-  "name": "1.5",
-  "notes": "5 pinned apps beside settings in the app list, a 4x3 tile size, and T10's own notification bar and lock screen (both off until you turn them on)",
-  "sha256": "fb7ec9f320e9fa88cd6b37e92fc3a4fa9020dac1eb934fa699925bb9c1f3396b"
+  "code": 24,
+  "name": "1.5.1",
+  "notes": "The new tile size is now 2x3 (two wide, three tall) instead of 4x3",
+  "sha256": "a90aa8572bde7a839b2d7b909e348afb23f50fa6866ea15e0cf9cf54cf69c01c"
 }

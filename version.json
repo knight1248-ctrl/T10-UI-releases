@@ -1,6 +1,6 @@
 {
-  "code": 21,
-  "name": "1.4",
-  "notes": "Galaxy Link: messages, music and files on a BlackBerry with T10 Mini.",
-  "sha256": "5b9306aff68bc73e1cd3a4356a26418c7053d0835d5abd9909539b6cd4ed7bfa"
+  "code": 22,
+  "name": "1.4.1",
+  "notes": "Send files to the BlackBerry from Galaxy Link settings, over Wi-Fi.",
+  "sha256": "7063f02c7670fc5bb17ac74a4450aa00e692c9fe38641a22fcfa882bdfd07d20"
 }

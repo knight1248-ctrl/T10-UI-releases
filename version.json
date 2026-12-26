@@ -1,6 +1,6 @@
 {
-  "code": 28,
-  "name": "1.7",
-  "notes": "New settings design, a tilt switch, motion timed like the original Windows Phone, and new apps are marked",
-  "sha256": "fc7d1967554be9355875b98af665412666c2c9eac6ac722c7db1ead39c06342f"
+  "code": 29,
+  "name": "1.8",
+  "notes": "App colors on tiles, quiet hours on a schedule, one search for apps, people and the web, a widget page left of Start, and Kid's Corner",
+  "sha256": "9dc3afdcf60bf3c93a28b8be587713a209ac973befa08bf620762eeb076cb746"
 }

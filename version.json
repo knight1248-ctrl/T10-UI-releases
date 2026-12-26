@@ -1,6 +1,6 @@
 {
-  "code": 22,
-  "name": "1.4.1",
-  "notes": "Send files to the BlackBerry from Galaxy Link settings, over Wi-Fi.",
-  "sha256": "7063f02c7670fc5bb17ac74a4450aa00e692c9fe38641a22fcfa882bdfd07d20"
+  "code": 23,
+  "name": "1.5",
+  "notes": "5 pinned apps beside settings in the app list, a 4x3 tile size, and T10's own notification bar and lock screen (both off until you turn them on)",
+  "sha256": "fb7ec9f320e9fa88cd6b37e92fc3a4fa9020dac1eb934fa699925bb9c1f3396b"
 }

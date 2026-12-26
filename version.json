@@ -1,6 +1,6 @@
 {
-  "code": 27,
-  "name": "1.6",
-  "notes": "Customize the lock screen: wallpaper, clock, widgets and buttons. Pull down on Start for your notifications, with no special access",
-  "sha256": "57a431c4e4ec5f07c2c46c58e473f3841226aa972aabd4dc4e9d5282335652b8"
+  "code": 28,
+  "name": "1.7",
+  "notes": "New settings design, a tilt switch, motion timed like the original Windows Phone, and new apps are marked",
+  "sha256": "fc7d1967554be9355875b98af665412666c2c9eac6ac722c7db1ead39c06342f"
 }

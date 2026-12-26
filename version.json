@@ -1,6 +1,6 @@
 {
-  "code": 19,
-  "name": "1.2.1",
-  "notes": "Black and white styles, and clearer messages when an update stops.",
-  "sha256": "bcc7e7330c3e20379e288f8390a5aacbe10b99f1ba875b8efd344704529cf1ec"
+  "code": 20,
+  "name": "1.3",
+  "notes": "Place tiles anywhere, pin contacts and websites, tile animations and a moving wallpaper.",
+  "sha256": "79481c9682b79eb45dfb4214b294cd3c0ffad6fd9e1806ae1caf1dd2fb85ee98"
 }

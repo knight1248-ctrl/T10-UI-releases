@@ -1,6 +1,6 @@
 {
-  "code": 25,
-  "name": "1.5.2",
-  "notes": "The new tile size is now 3x2 (three wide, two tall)",
-  "sha256": "31f87b1321da4c184488f594f25be2da6f6ade0dd8d9ff0fc39cc795c9baaf08"
+  "code": 26,
+  "name": "1.5.3",
+  "notes": "New settings logo, and settings pages stay where they are when you tap something",
+  "sha256": "d2be481f1383f64b6d5fe2f85cd192d75b7ab1302fff9c0de3333b05c1463777"
 }

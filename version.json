@@ -1,6 +1,6 @@
 {
-  "code": 24,
-  "name": "1.5.1",
-  "notes": "The new tile size is now 2x3 (two wide, three tall) instead of 4x3",
-  "sha256": "a90aa8572bde7a839b2d7b909e348afb23f50fa6866ea15e0cf9cf54cf69c01c"
+  "code": 25,
+  "name": "1.5.2",
+  "notes": "The new tile size is now 3x2 (three wide, two tall)",
+  "sha256": "31f87b1321da4c184488f594f25be2da6f6ade0dd8d9ff0fc39cc795c9baaf08"
 }

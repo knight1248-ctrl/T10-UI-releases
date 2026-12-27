@@ -1,6 +1,6 @@
 {
-  "code": 31,
-  "name": "2.0",
-  "notes": "A new app list with letters that stay on top, and tiles that start Google Maps directions",
-  "sha256": "6c109a19b622683839d4ed52b3bfeb6a085021bbfc3494e36709d9036991cdd1"
+  "code": 32,
+  "name": "2.1",
+  "notes": "News, F1 countdown and parking tiles, app colors in the app list, directions you can change, and a weekly backup",
+  "sha256": "de87e3a47170b8f7a7f74f47dfb1fb6287ad92234543c2d69699a549b2b7c174"
 }

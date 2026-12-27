@@ -1,6 +1,6 @@
 {
-  "code": 29,
-  "name": "1.8",
-  "notes": "App colors on tiles, quiet hours on a schedule, one search for apps, people and the web, a widget page left of Start, and Kid's Corner",
-  "sha256": "9dc3afdcf60bf3c93a28b8be587713a209ac973befa08bf620762eeb076cb746"
+  "code": 30,
+  "name": "1.9",
+  "notes": "A news page left of Start, made of tiles, with your own topics",
+  "sha256": "f843aa47b28a330304d07adb5c5ce16369d70f9b609a1cc677efb462986d831f"
 }

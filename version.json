@@ -1,6 +1,6 @@
 {
-  "code": 37,
-  "name": "2.3",
-  "notes": "Live updates: a new tile that lists deliveries, food, rides, events and payments coming up",
-  "sha256": "433dd73842938d29deefa411365527a5c3f701215d884d2b0870a18d042aa364"
+  "code": 38,
+  "name": "2.3.1",
+  "notes": "The Live updates tile is gone, along with everything it saved",
+  "sha256": "d2bd5767df06c9d9e2b2fae8d4b095d1da520d5095f7cd3a69d93ecf81fc9a06"
 }

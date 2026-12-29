@@ -1,6 +1,6 @@
 {
-  "code": 33,
-  "name": "2.1.1",
-  "notes": "News, F1 countdown and parking tiles, app colors in the app list, directions you can change, and a weekly backup",
-  "sha256": "49a3b5b916fd72dc92353e0b2704dbb574d08fa0a516f1670ff0475b95b86f9b"
+  "code": 34,
+  "name": "2.2",
+  "notes": "Wallpaper presets, day and night theme, weather for several places, one light switch tile, widgets that match, rounder settings. The notification bar and lock screen are gone",
+  "sha256": "b397a09a308ee4f4097cca0b810bd9b7376776dd56095ca7e8276f06d52899ec"
 }

@@ -1,6 +1,6 @@
 {
-  "code": 34,
-  "name": "2.2",
-  "notes": "Wallpaper presets, day and night theme, weather for several places, one light switch tile, widgets that match, rounder settings. The notification bar and lock screen are gone",
-  "sha256": "b397a09a308ee4f4097cca0b810bd9b7376776dd56095ca7e8276f06d52899ec"
+  "code": 35,
+  "name": "2.2.1",
+  "notes": "Wallpaper has a None button again, for just your tiles",
+  "sha256": "c6aab38b2bb59c5fb204babcacd0b1b8c0ca5d7c0f90634aba62c320ec7fe483"
 }

@@ -1,6 +1,6 @@
 {
-  "code": 38,
-  "name": "2.3.1",
-  "notes": "The Live updates tile is gone, along with everything it saved",
-  "sha256": "d2bd5767df06c9d9e2b2fae8d4b095d1da520d5095f7cd3a69d93ecf81fc9a06"
+  "code": 39,
+  "name": "2.4",
+  "notes": "New note tile at the top of Start: tap it and type. Hold it to clear it or take it off.",
+  "sha256": "8200666be9a359c729b224d1f145c4729e5f3f62b486ecde668925b8666b7788"
 }

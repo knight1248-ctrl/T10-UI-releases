@@ -1,6 +1,6 @@
 {
-  "code": 39,
-  "name": "2.4",
-  "notes": "New note tile at the top of Start: tap it and type. Hold it to clear it or take it off.",
-  "sha256": "8200666be9a359c729b224d1f145c4729e5f3f62b486ecde668925b8666b7788"
+  "code": 40,
+  "name": "2.5",
+  "notes": "Settings, Note tile: fonts, sizes, colors, bold, italic, underline and a taller tile. New gym schedule on the right side of the note tile.",
+  "sha256": "8d1d333bdc78cfa302b7e1944873f3d24a311699d51d33f4b86d5b41132f5e1f"
 }
